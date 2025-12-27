@@ -1,0 +1,2 @@
+# Tarik
+clicker-game
